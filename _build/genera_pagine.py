@@ -9,6 +9,10 @@ TRIPS = {
     title='Capodanno tra sconosciuti ai Piani Resinelli | Ricatravel',
     desc='Capodanno con 100 sconosciuti ai Piani Resinelli, dal 30 dicembre al 2 gennaio: casa alpina, pensione completa, ciaspolate e festa. 467 €.',
     name='Capodanno tra sconosciuti ai Piani Resinelli', img='capodanno.jpg', price='467', avail='LimitedAvailability'),
+  'tenerife': dict(
+    title='Tenerife tra sconosciuti: viaggio di gruppo alle Canarie | Ricatravel',
+    desc='Tenerife in gruppo dal 17 al 22 gennaio 2027: Teide al tramonto, Masca, Anaga, spiagge e lezione di surf, con appartamenti e auto inclusi. 497 €.',
+    name='Tenerife tra sconosciuti', img='tenerife.jpg', price='497', avail='LimitedAvailability'),
   'neve': dict(
     title='Weekend sulla neve in Val di Sole tra sconosciuti | Ricatravel',
     desc='Weekend sulla neve in Val di Sole dal 22 al 25 gennaio 2027: sci a Marilleva e Folgarida, apreski e agriturismo in stile chalet. 657 €.',
